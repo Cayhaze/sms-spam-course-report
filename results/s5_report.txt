@@ -1,0 +1,25 @@
+阶段5 鲁棒性与可解释性
+============================================================
+一、变体鲁棒性（F1）
+model          char_svc  textcnn  word_svc
+variant                                   
+original         0.9889   0.9831    0.9908
+homophone        0.9881   0.9824    0.9903
+symbol_insert    0.9651   0.6510    0.5686
+char_split       0.1891   0.8209    0.7942
+fullwidth        0.9052   0.8163    0.8729
+traditional      0.9877   0.9831    0.9900
+mixed            0.9756   0.7984    0.7614
+
+二、模型 F1 相对原始集下降幅度（越大越脆弱）
+model          char_svc  textcnn  word_svc
+variant                                   
+original         0.0000   0.0000    0.0000
+homophone        0.0008   0.0007    0.0005
+symbol_insert    0.0238   0.3321    0.4222
+char_split       0.7998   0.1622    0.1966
+fullwidth        0.0837   0.1668    0.1179
+traditional      0.0012   0.0000    0.0008
+mixed            0.0133   0.1847    0.2294
+
+三、错例：误报(FP) 77 条（抽样上限300），漏报(FN) 137 条（抽样上限300），详见 s5_errors.csv

@@ -1,0 +1,140 @@
+[
+  {
+    "features": "word",
+    "model": "MultinomialNB",
+    "params": "{'alpha': 1.0, 'class_prior': [0.5, 0.5], 'fit_prior': True, 'force_alpha': True}",
+    "val_f1": 0.9141,
+    "train_sec": 0.1,
+    "accuracy": 0.9783,
+    "precision": 0.8218,
+    "recall": 0.9969,
+    "f1": 0.9009,
+    "roc_auc": 0.9997,
+    "pr_auc": 0.9981,
+    "confusion_matrix": [
+      [
+        103217,
+        2514
+      ],
+      [
+        36,
+        11594
+      ]
+    ]
+  },
+  {
+    "features": "word",
+    "model": "LogisticRegression",
+    "params": "{'C': 4.0, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': None, 'max_iter': 1000, 'multi_class': 'auto', 'n_jobs': None, 'penalty': 'l2', 'random_state': None, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+    "val_f1": 0.9868,
+    "train_sec": 5.1,
+    "accuracy": 0.998,
+    "precision": 0.9911,
+    "recall": 0.9891,
+    "f1": 0.9901,
+    "roc_auc": 0.9997,
+    "pr_auc": 0.9984,
+    "confusion_matrix": [
+      [
+        105628,
+        103
+      ],
+      [
+        127,
+        11503
+      ]
+    ]
+  },
+  {
+    "features": "word",
+    "model": "LinearSVC",
+    "params": "{'C': 1.0, 'class_weight': 'balanced', 'dual': 'auto', 'fit_intercept': True, 'intercept_scaling': 1, 'loss': 'squared_hinge', 'max_iter': 5000, 'multi_class': 'ovr', 'penalty': 'l2', 'random_state': None, 'tol': 0.0001, 'verbose': 0}",
+    "val_f1": 0.9888,
+    "train_sec": 3.8,
+    "accuracy": 0.9982,
+    "precision": 0.9933,
+    "recall": 0.9882,
+    "f1": 0.9908,
+    "roc_auc": 0.9996,
+    "pr_auc": 0.9984,
+    "confusion_matrix": [
+      [
+        105654,
+        77
+      ],
+      [
+        137,
+        11493
+      ]
+    ]
+  },
+  {
+    "features": "char",
+    "model": "MultinomialNB",
+    "params": "{'alpha': 0.1, 'class_prior': [0.5, 0.5], 'fit_prior': True, 'force_alpha': True}",
+    "val_f1": 0.9093,
+    "train_sec": 0.1,
+    "accuracy": 0.9831,
+    "precision": 0.8556,
+    "recall": 0.9974,
+    "f1": 0.9211,
+    "roc_auc": 0.9998,
+    "pr_auc": 0.9983,
+    "confusion_matrix": [
+      [
+        103773,
+        1958
+      ],
+      [
+        30,
+        11600
+      ]
+    ]
+  },
+  {
+    "features": "char",
+    "model": "LogisticRegression",
+    "params": "{'C': 4.0, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': None, 'max_iter': 1000, 'multi_class': 'auto', 'n_jobs': None, 'penalty': 'l2', 'random_state': None, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+    "val_f1": 0.9816,
+    "train_sec": 7.1,
+    "accuracy": 0.9971,
+    "precision": 0.9825,
+    "recall": 0.9888,
+    "f1": 0.9856,
+    "roc_auc": 0.9996,
+    "pr_auc": 0.998,
+    "confusion_matrix": [
+      [
+        105526,
+        205
+      ],
+      [
+        130,
+        11500
+      ]
+    ]
+  },
+  {
+    "features": "char",
+    "model": "LinearSVC",
+    "params": "{'C': 1.0, 'class_weight': 'balanced', 'dual': 'auto', 'fit_intercept': True, 'intercept_scaling': 1, 'loss': 'squared_hinge', 'max_iter': 5000, 'multi_class': 'ovr', 'penalty': 'l2', 'random_state': None, 'tol': 0.0001, 'verbose': 0}",
+    "val_f1": 0.986,
+    "train_sec": 5.3,
+    "accuracy": 0.9978,
+    "precision": 0.9882,
+    "recall": 0.9895,
+    "f1": 0.9889,
+    "roc_auc": 0.9995,
+    "pr_auc": 0.9981,
+    "confusion_matrix": [
+      [
+        105594,
+        137
+      ],
+      [
+        122,
+        11508
+      ]
+    ]
+  }
+]

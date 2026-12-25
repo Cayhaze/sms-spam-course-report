@@ -1,0 +1,8 @@
+阶段2 基线实验结果
+============================================================
+word  MultinomialNB        F1=0.9009 P=0.8218 R=0.9969 Acc=0.9783 PR-AUC=0.9981 ROC-AUC=0.9997 训练=0.1s
+word  LogisticRegression   F1=0.9901 P=0.9911 R=0.9891 Acc=0.9980 PR-AUC=0.9984 ROC-AUC=0.9997 训练=5.1s
+word  LinearSVC            F1=0.9908 P=0.9933 R=0.9882 Acc=0.9982 PR-AUC=0.9984 ROC-AUC=0.9996 训练=3.8s
+char  MultinomialNB        F1=0.9211 P=0.8556 R=0.9974 Acc=0.9831 PR-AUC=0.9983 ROC-AUC=0.9998 训练=0.1s
+char  LogisticRegression   F1=0.9856 P=0.9825 R=0.9888 Acc=0.9971 PR-AUC=0.9980 ROC-AUC=0.9996 训练=7.1s
+char  LinearSVC            F1=0.9889 P=0.9882 R=0.9895 Acc=0.9978 PR-AUC=0.9981 ROC-AUC=0.9995 训练=5.3s

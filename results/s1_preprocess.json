@@ -1,0 +1,26 @@
+{
+  "raw_lines_used": 799920,
+  "invalid_or_filtered": 80,
+  "duplicates_removed": 17517,
+  "conflicting_label_keys": 2,
+  "clean_records": 782403,
+  "elapsed_sec": 5.1,
+  "split": {
+    "train": {
+      "n": 547682,
+      "spam_ratio": 0.0991
+    },
+    "val": {
+      "n": 117360,
+      "spam_ratio": 0.0991
+    },
+    "test": {
+      "n": 117361,
+      "spam_ratio": 0.0991
+    }
+  },
+  "min_len": 2,
+  "max_len": 500,
+  "seed": 42,
+  "avg_tokens_train": 14.03
+}
